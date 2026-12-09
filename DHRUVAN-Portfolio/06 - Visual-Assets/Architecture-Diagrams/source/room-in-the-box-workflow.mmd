@@ -1,0 +1,12 @@
+flowchart TD
+    U([User: topic + 2 to 5 roles]) --> M[Master AI<br/>opens the discussion]
+    M --> L{{Turn loop<br/>shared transcript}}
+    L --> MG[Manager AI<br/>reads transcript, picks ONE next speaker<br/>and a short instruction]
+    MG --> R[Selected role replies<br/>Student, Professor, Scientist, Judge,<br/>Technical Expert, PM, Devil's Advocate, custom]
+    R --> L
+    L -- wrap-up turn --> W[One role states the decision it believes was reached]
+    W --> C[Concluder<br/>Decision / Why / Trade-offs / Next steps]
+    C --> F[Master AI<br/>writes the final answer]
+    F --> O([Final synthesis to user])
+    L -. every message .-> SSE[SSE stream to browser]
+    L -. persisted .-> DB[(Supabase<br/>sessions + events)]

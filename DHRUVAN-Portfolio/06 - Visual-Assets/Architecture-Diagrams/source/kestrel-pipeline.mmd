@@ -1,0 +1,14 @@
+flowchart TD
+    A([User signs in<br/>Google via Firebase Auth]) --> B[Load chat history,<br/>active tasks and relevant memory]
+    B --> C[Intent / context detection agent<br/>reads the user message]
+    C --> D{Explicit reminder<br/>intent?}
+    D -- No, casual statement --> G
+    D -- Yes --> E[Structured task plan<br/>split multi-item requests,<br/>stagger times, clarify ambiguity]
+    E --> F[(PostgreSQL<br/>transactional task writes<br/>Drizzle ORM)]
+    F --> H[Memory curation<br/>keep useful cross-session facts]
+    H --> G[Grounded response<br/>generated for the user]
+    F -.-> S[Scheduler + background worker<br/>idempotency guards, timezone and quiet hours]
+    S --> N1[Server-Sent Events<br/>live in-app follow-ups]
+    S --> N2[Web Push<br/>browser notifications]
+    classDef db fill:#eef2ff,stroke:#4f46e5,color:#1e1b4b;
+    class F db;

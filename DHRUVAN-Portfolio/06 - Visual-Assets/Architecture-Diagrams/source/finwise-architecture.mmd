@@ -1,0 +1,12 @@
+flowchart TD
+    FE[Frontend<br/>HTML, CSS, vanilla JS] -->|REST /api/v1 + Supabase JWT| API[FastAPI backend<br/>modular monolith]
+    API --> SV[Deterministic services<br/>analytics, forecasting, anomalies,<br/>simulation, stress tests, twin, goals, budgets]
+    API --> AI[AI Coach service]
+    AI <-->|tool calls| G[Groq<br/>GPT-OSS 120B]
+    AI -->|13 server-bound tools| SV
+    SV --> ORM[SQLAlchemy + Alembic]
+    ORM --> DB[(PostgreSQL / SQLite)]
+    API --> IMP[Import pipeline<br/>CSV, Excel, PDF parsers]
+    IMP --> ORM
+    classDef rule fill:#ecfdf5,stroke:#059669,color:#064e3b;
+    class SV rule;

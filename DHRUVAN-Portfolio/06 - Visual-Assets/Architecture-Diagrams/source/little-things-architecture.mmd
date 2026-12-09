@@ -1,0 +1,21 @@
+flowchart LR
+    subgraph Data["src/data"]
+      P[products x30<br/>categories<br/>personalisation<br/>site copy, coupons]
+    end
+    subgraph Logic["src/lib"]
+      PR[pricing.ts<br/>unit price, totals,<br/>shipping, coupons]
+    end
+    subgraph State["src/store - Zustand + localStorage"]
+      CS[cart] --- WS[wishlist] --- UI[ui] --- LO[last order]
+    end
+    subgraph View["src/components + src/app"]
+      CMP[Reusable components<br/>Customiser, HamperBuilder,<br/>CartDrawer, CheckoutForm]
+      RT[17 App Router page routes]
+    end
+    subgraph Anim["Animation layer"]
+      A1[SmoothScroll / Lenis] --- A2[PageFX / GSAP ScrollTrigger] --- A3[Preloader, Cursor,<br/>Magnetic, SplitText] --- A4[Three.js gift scene<br/>with CSS fallback]
+    end
+    P --> PR --> CS
+    P --> CMP
+    CS --> CMP --> RT
+    Anim -.-> RT

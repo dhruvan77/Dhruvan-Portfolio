@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-tertiary": "#ffffff", "inverse-surface": "#2f3130", "secondary-container": "#6063ee", "primary-fixed": "#e2dfff", "surface-container": "#eeeeec", "on-tertiary-container": "#d7d8ff", "on-secondary": "#ffffff", "background": "#f9f9f7", "on-secondary-fixed-variant": "#2f2ebe", "tertiary-container": "#4a55be", "on-tertiary-fixed": "#000767", "primary-container": "#4f46e5", "tertiary-fixed-dim": "#bdc2ff", "on-surface-variant": "#464555", "surface-container-lowest": "#ffffff", "primary-fixed-dim": "#c3c0ff", "surface-container-low": "#f4f4f2", "inverse-on-surface": "#f1f1ef", "surface-dim": "#dadad8", "on-primary": "#ffffff", "on-background": "#1a1c1b", "on-primary-container": "#dad7ff", "surface-tint": "#4d44e3", "surface-container-high": "#e8e8e6", "on-error-container": "#93000a", "tertiary": "#313ba4", "outline-variant": "#c7c4d8", "surface": "#f9f9f7", "on-primary-fixed-variant": "#3323cc", "secondary-fixed-dim": "#c0c1ff", "primary": "#3525cd", "secondary-fixed": "#e1e0ff", "surface-bright": "#f9f9f7", "error": "#ba1a1a", "on-surface": "#1a1c1b", "secondary": "#4648d4", "surface-variant": "#e2e3e1", "on-primary-fixed": "#0f0069", "on-secondary-fixed": "#07006c", "on-secondary-container": "#fffbff", "on-tertiary-fixed-variant": "#2f3aa3", "outline": "#777587", "on-error": "#ffffff", "inverse-primary": "#c3c0ff", "error-container": "#ffdad6", "tertiary-fixed": "#e0e0ff", "surface-container-highest": "#e2e3e1" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "gutter": "1.5rem", "margin-sm": "1.25rem", "gutter-sm": "1rem", "space-lg": "1.25rem", "space-md": "0.75rem", "space-xs": "0.25rem", "space-xl": "2rem", "space-sm": "0.5rem", "margin": "2rem" }, "fontFamily": { "body-lg": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen relative overflow-x-hidden"><header class="fixed top-0 left-0 right-0 z-50 pointer-events-none"><div class="h-20 w-full px-gutter flex items-center justify-between pointer-events-auto"><div class="flex items-center gap-space-md"><div class="w-10 h-10 rounded-full bg-surface-container-lowest/70 backdrop-blur-xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.04)] flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[20px]">auto_awesome</span></div><nav class="hidden sm:flex items-center gap-space-xs p-1 bg-surface-container-lowest/60 backdrop-blur-xl rounded-full shadow-[0_4px_16px_-2px_rgba(80,75,70,0.04)]" data-active-classes="bg-surface-container-high text-on-surface font-label-md text-label-md rounded-full"><a aria-current="page" class="px-space-md py-1 transition-colors bg-surface-container-high text-on-surface font-label-md text-label-md rounded-full" data-path="spatial-room" href="#">Sanctuary</a><a class="px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="dialogue-history" href="#">Memories</a></nav></div><div class="flex items-center gap-space-sm"><button aria-label="Ambient Audio" class="w-10 h-10 rounded-full bg-surface-container-lowest/70 backdrop-blur-xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.04)] flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">graphic_eq</span></button><button aria-label="Settings" class="w-10 h-10 rounded-full bg-surface-container-lowest/70 backdrop-blur-xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.04)] flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">tune</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs shadow-[0_2px_8px_rgba(79,70,229,0.25)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 min-h-screen relative flex flex-col"><div class="flex flex-col w-full relative min-h-screen select-none overflow-hidden font-body-md text-on-surface">
+<!-- Spatial Interactive Canvas Container -->
+<div class="relative w-full h-[calc(100vh-5rem)] flex flex-col justify-between overflow-hidden">
+<!-- Scenic Photographic Spatial Room Layer -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<img alt="Spatial room with four animated characters Milo, Pip, Nori, and Tavi" class="w-full h-full object-cover object-center scale-[1.01] transition-transform duration-1000 ease-out" id="spatial-canvas-bg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjpjjLglYPgAYtIXVsdY8ZdXQGDusXEFf0wkUetvXJkxfPeVGFKbla50UIprkl7I5RNjiJDnBrO7hqmXZLY1weEvKma4gzHjqC6Mo7-AGlRA18hxwVZWvotjnfRB7w6O7a_HPfgnMnF3n1uoLCGQL_cuenUIlOUXWLAkxX5QN_QaFt4DrhRFe3sg5IrWY5dGau1rLYOjY3xqUNUsnh7xnsuK01IHygpau3-ICUvTE"/>
+<!-- Natural Daylight Diffusion Overlay for Glassmorphic Depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/20 opacity-80"></div>
+<div class="absolute inset-0 bg-radial from-transparent via-surface/10 to-surface/40"></div>
+<!-- Character Dynamic Spatial Focus Halos -->
+<div class="absolute top-[28%] left-[8%] w-[22%] h-[48%] rounded-full bg-primary/10 blur-3xl opacity-0 transition-opacity duration-700 pointer-events-none" id="halo-milo"></div>
+<div class="absolute top-[25%] left-[28%] w-[26%] h-[52%] rounded-full bg-secondary-container/15 blur-3xl opacity-0 transition-opacity duration-700 pointer-events-none" id="halo-pip"></div>
+<div class="absolute top-[28%] left-[52%] w-[24%] h-[48%] rounded-full bg-tertiary-container/15 blur-3xl opacity-0 transition-opacity duration-700 pointer-events-none" id="halo-nori"></div>
+<div class="absolute top-[26%] left-[70%] w-[24%] h-[50%] rounded-full bg-primary/10 blur-3xl opacity-0 transition-opacity duration-700 pointer-events-none" id="halo-tavi"></div>
+</div>
+<!-- Top Float Bar: Status Pill & Interactive State Simulation Switcher -->
+<div class="relative z-30 w-full px-gutter pt-space-sm flex flex-col sm:flex-row items-center justify-between gap-space-sm">
+<!-- Ambient Companion Status Indicator Capsule -->
+<div class="flex items-center gap-space-sm px-space-md py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.06)] transition-all duration-300" id="status-pill">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75" id="status-pulse-ring"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary" id="status-pulse-dot"></span>
+</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium tracking-wide" id="status-text">
+          Room Quiet · 4 Companions Present
+        </span>
+</div>
+<!-- Interactive Scenario Quick-Tester (Fulfilling all requested state demonstrations) -->
+<div class="flex items-center p-1 rounded-full bg-surface-container-lowest/70 backdrop-blur-2xl shadow-[0_4px_20px_-2px_rgba(80,75,70,0.08)]">
+<div class="hidden lg:flex items-center pl-space-md pr-space-xs text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider opacity-60">
+          Simulate
+        </div>
+<div aria-label="Presence States" class="flex items-center gap-0.5" role="tablist">
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface transition-all duration-200 bg-surface-container-high shadow-sm" id="btn-state-idle" onclick="setSimState('idle')">
+            Idle
+          </button>
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="btn-state-listening" onclick="setSimState('listening')">
+            Listening
+          </button>
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="btn-state-pip-speaking" onclick="setSimState('pip-speaking')">
+            Pip Speaking
+          </button>
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="btn-state-sequential" onclick="setSimState('sequential')">
+            Sequential (Nori)
+          </button>
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="btn-state-interrupted" onclick="setSimState('interrupted')">
+            Interrupted
+          </button>
+<button class="state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200" id="btn-state-welcome" onclick="setSimState('welcome')">
+            Welcome
+          </button>
+</div>
+</div>
+<!-- Quick Room Soundscape & Volume Popout -->
+<div class="relative hidden md:flex items-center">
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.06)] hover:bg-surface-container-lowest text-on-surface-variant hover:text-on-surface transition-all" id="audio-settings-toggle" onclick="toggleVolumeSlider()">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+<span class="font-label-md text-label-md">Presence 80%</span>
+</button>
+<!-- Collapsible Mini Slider Slider -->
+<div class="hidden absolute right-0 top-10 p-space-md rounded-lg bg-surface-container-lowest/95 backdrop-blur-3xl shadow-[0_12px_32px_-4px_rgba(80,75,70,0.12)] w-48 flex flex-col gap-2 z-40" id="volume-popover">
+<div class="flex items-center justify-between text-on-surface font-label-sm text-label-sm">
+<span>Spatial Audio</span>
+<span class="text-primary font-medium">80%</span>
+</div>
+<input class="w-full accent-primary h-1.5 bg-surface-container-highest rounded-full appearance-none cursor-pointer" max="100" min="0" type="range" value="80"/>
+</div>
+</div>
+</div>
+<!-- Active Floating Dialogue Canvas (Anchored dynamically above speakers) -->
+<div class="relative z-20 w-full flex-1 flex flex-col justify-start items-center px-gutter pt-space-xl pointer-events-none">
+<!-- Speech Dialogue Balloon: Pip (Default Speaking) -->
+<div class="pointer-events-auto transform transition-all duration-500 ease-out flex flex-col items-center max-w-xl w-full opacity-0 translate-y-4 scale-95 pointer-events-none" id="dialogue-pip">
+<div class="relative w-full p-space-lg rounded-lg bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_16px_40px_-6px_rgba(80,75,70,0.12),0_4px_16px_-2px_rgba(80,75,70,0.04)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container/20 flex items-center justify-center text-primary font-headline-sm text-headline-sm font-semibold">
+                P
+              </div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Pip</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant/70">Creative Catalyst</span>
+</div>
+</div>
+<!-- Voice Frequency Visualizer + Stop Pill -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-end gap-1 h-5 px-space-xs">
+<span class="w-1 bg-primary rounded-full animate-[bounce_0.8s_infinite] h-2"></span>
+<span class="w-1 bg-primary rounded-full animate-[bounce_0.6s_infinite_0.15s] h-4"></span>
+<span class="w-1 bg-secondary-container rounded-full animate-[bounce_0.9s_infinite_0.3s] h-5"></span>
+<span class="w-1 bg-primary rounded-full animate-[bounce_0.7s_infinite_0.1s] h-3"></span>
+<span class="w-1 bg-primary-container rounded-full animate-[bounce_0.5s_infinite_0.25s] h-2"></span>
+</div>
+<!-- Refined Clean Stop Pill Button -->
+<button class="flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors shadow-sm" onclick="setSimState('interrupted')">
+<span class="material-symbols-outlined text-[15px] text-error">stop_circle</span>
+<span>Interrupt</span>
+</button>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed pl-1">
+            "Alright, let's figure this out together! What if we flip the entire premise around and start directly with what excites you most?"
+          </p>
+<!-- Subtle Anchor Arrow Stem to Pip's Position -->
+<div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 w-5 h-5 bg-surface-container-lowest/90 backdrop-blur-2xl rotate-45 rounded-sm shadow-[4px_4px_8px_-2px_rgba(80,75,70,0.06)] pointer-events-none"></div>
+</div>
+</div>
+<!-- Speech Dialogue Balloon: Nori (Sequential Second Speaker) -->
+<div class="pointer-events-auto transform transition-all duration-500 ease-out flex flex-col items-center max-w-xl w-full opacity-0 translate-y-4 scale-95 pointer-events-none mt-2" id="dialogue-nori">
+<div class="relative w-full p-space-lg rounded-lg bg-surface-container-lowest/90 backdrop-blur-2xl shadow-[0_16px_40px_-6px_rgba(80,75,70,0.12),0_4px_16px_-2px_rgba(80,75,70,0.04)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary font-headline-sm text-headline-sm font-semibold">
+                N
+              </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">Nori</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">Turn 2 · Queue active</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant/70">Lead Synthesizer</span>
+</div>
+</div>
+<!-- Frequency + Stop -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-end gap-1 h-5 px-space-xs">
+<span class="w-1 bg-tertiary rounded-full animate-[bounce_0.7s_infinite] h-3"></span>
+<span class="w-1 bg-tertiary-container rounded-full animate-[bounce_0.5s_infinite_0.1s] h-5"></span>
+<span class="w-1 bg-tertiary rounded-full animate-[bounce_0.8s_infinite_0.2s] h-2"></span>
+</div>
+<button class="flex items-center gap-1.5 px-space-md py-1 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors shadow-sm" onclick="setSimState('interrupted')">
+<span class="material-symbols-outlined text-[15px] text-error">stop_circle</span>
+<span>Interrupt</span>
+</button>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed pl-1">
+            "Building on Pip's point, looking at your timeline from earlier, that might actually cut your prep time in half without sacrificing quality."
+          </p>
+<!-- Context anchor pip -->
+<div class="absolute -bottom-2.5 left-[64%] -translate-x-1/2 w-5 h-5 bg-surface-container-lowest/90 backdrop-blur-2xl rotate-45 rounded-sm shadow-[4px_4px_8px_-2px_rgba(80,75,70,0.06)] pointer-events-none"></div>
+</div>
+</div>
+<!-- User Active Speech Transcript Bubble (Listening State) -->
+<div class="pointer-events-auto transform transition-all duration-400 ease-out max-w-md w-full opacity-0 translate-y-3 pointer-events-none" id="listening-transcript">
+<div class="p-space-md px-space-lg rounded-full bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_8px_24px_-4px_rgba(80,75,70,0.08)] flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm truncate">
+<span class="material-symbols-outlined text-primary text-[20px] animate-pulse">mic</span>
+<span class="font-body-md text-body-md text-on-surface italic truncate" id="live-speech-transcription">
+              "How can we streamline the first milestone by Friday?..."
+            </span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant shrink-0 bg-surface-container-high px-2 py-0.5 rounded-full">Streaming</span>
+</div>
+</div>
+<!-- Welcome / Empty Prompt Showcase Card -->
+<div class="pointer-events-auto transform transition-all duration-500 ease-out max-w-xl w-full opacity-0 translate-y-4 pointer-events-none" id="welcome-card">
+<div class="p-space-xl rounded-lg bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_16px_40px_-6px_rgba(80,75,70,0.1)] text-center flex flex-col items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[26px]">groups_3</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-md text-headline-md text-on-surface">Your Think-Tank is Assembled</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+              Milo, Pip, Nori, and Tavi are seated with you. Share a thought, daily dilemma, or explore an idea together.
+            </p>
+</div>
+<!-- Conversational Starters -->
+<div class="flex flex-wrap justify-center gap-space-sm pt-space-xs">
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-all shadow-sm" onclick="startIdea('Refining project goals')">
+              "Help me rethink this week's goals"
+            </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-all shadow-sm" onclick="startIdea('Creative brainstorming')">
+              "Brainstorm an unexpected angle"
+            </button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-all shadow-sm" onclick="startIdea('Tackle complex decision')">
+              "Weigh pros & cons for a pivot"
+            </button>
+</div>
+</div>
+</div>
+<!-- Interrupted Tag -->
+<div class="pointer-events-auto transform transition-all duration-300 ease-out opacity-0 translate-y-2 pointer-events-none" id="interrupted-pill">
+<div class="px-space-lg py-2 rounded-full bg-surface-container-highest/90 backdrop-blur-xl shadow-sm flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-outline text-[18px]">motion_photos_paused</span>
+<span>Interrupted · Milo, Pip, Nori & Tavi are listening attentively</span>
+</div>
+</div>
+</div>
+<!-- Bottom Stage Controls: Character Dock + Hero Mic Stage + Collapsible Input -->
+<div class="relative z-30 w-full px-gutter pb-space-lg flex flex-col items-center gap-space-md">
+<div class="w-full flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Left Side: Companion Portrait Selector & Presence Bar -->
+<div class="flex items-center gap-space-xs p-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_8px_24px_-4px_rgba(80,75,70,0.06)]">
+<!-- Milo Avatar Chip -->
+<button class="group relative flex items-center gap-2 p-1 pr-3 rounded-full hover:bg-surface-container transition-all" id="chip-milo" onclick="focusCharacter('milo')" title="Milo (Invention & Strategy)">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center font-label-md text-label-md font-bold text-on-surface-variant">
+              M
+            </div>
+<span class="font-label-md text-label-md text-on-surface-variant group-hover:text-on-surface">Milo</span>
+</button>
+<!-- Pip Avatar Chip (Active Speaker Demo) -->
+<button class="group relative flex items-center gap-2 p-1 pr-3 rounded-full bg-surface-container-high transition-all" id="chip-pip" onclick="focusCharacter('pip')" title="Pip (Playful & Intuitive)">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-label-md text-label-md font-bold shadow-sm">
+              P
+            </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Pip</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping" id="pip-dot-indicator"></span>
+</button>
+<!-- Nori Avatar Chip -->
+<button class="group relative flex items-center gap-2 p-1 pr-3 rounded-full hover:bg-surface-container transition-all" id="chip-nori" onclick="focusCharacter('nori')" title="Nori (Analytical Insight)">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center font-label-md text-label-md font-bold text-on-surface-variant">
+              N
+            </div>
+<span class="font-label-md text-label-md text-on-surface-variant group-hover:text-on-surface">Nori</span>
+</button>
+<!-- Tavi Avatar Chip -->
+<button class="group relative flex items-center gap-2 p-1 pr-3 rounded-full hover:bg-surface-container transition-all" id="chip-tavi" onclick="focusCharacter('tavi')" title="Tavi (Guidance & Synthesis)">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center font-label-md text-label-md font-bold text-on-surface-variant">
+              T
+            </div>
+<span class="font-label-md text-label-md text-on-surface-variant group-hover:text-on-surface">Tavi</span>
+</button>
+</div>
+<!-- Center: Hero Mic Sphere with Ambient Ripples & Tactile Nested Stage -->
+<div class="flex flex-col items-center relative -mt-4 md:mt-0">
+<div class="relative flex items-center justify-center">
+<!-- Concentric Listening Pulse Rings (Active when listening) -->
+<div class="absolute w-28 h-28 rounded-full bg-primary/10 blur-md scale-95 opacity-0 transition-all duration-700" id="mic-ripple-outer"></div>
+<div class="absolute w-24 h-24 rounded-full bg-secondary-container/15 scale-90 opacity-0 transition-all duration-500" id="mic-ripple-inner"></div>
+<!-- Frosted Glass Outer Saucer Nest (104px) -->
+<div class="w-24 h-24 rounded-full bg-surface-container-lowest/60 backdrop-blur-2xl shadow-[0_12px_32px_-4px_rgba(80,75,70,0.08)] flex items-center justify-center p-2 transition-transform duration-300">
+<!-- Core Action Mic Sphere (68px) -->
+<button aria-label="Toggle Spatial Voice Transmission" class="w-16 h-16 rounded-full bg-gradient-to-tr from-primary to-secondary-container hover:from-primary hover:to-secondary text-on-primary flex items-center justify-center shadow-[0_8px_24px_rgba(79,70,229,0.35)] hover:shadow-[0_12px_32px_rgba(79,70,229,0.45)] hover:scale-105 active:scale-95 transition-all duration-200" id="hero-mic-btn" onclick="toggleMicrophone()">
+<span class="material-symbols-outlined text-[30px]" id="mic-icon" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+</div>
+<!-- Base Voice Cue Label -->
+<span class="mt-2 font-label-md text-label-md text-on-surface-variant/80 tracking-wide font-medium" id="mic-cue-label">
+            Tap to Speak
+          </span>
+</div>
+<!-- Right Side: Clean Non-Intrusive Text Input Capsule -->
+<div class="flex items-center gap-space-sm w-full md:w-auto justify-end">
+<div class="relative flex items-center w-full md:w-80 rounded-full bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_4px_16px_-2px_rgba(80,75,70,0.06)] px-space-md py-1.5 focus-within:bg-surface-container-lowest transition-all">
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/50 pr-8" id="thought-input" onkeydown="handleThoughtSubmit(event)" placeholder="Type a thought... (Press ↵)" type="text"/>
+<button aria-label="Send query" class="absolute right-2.5 w-7 h-7 rounded-full bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface-variant flex items-center justify-center transition-colors" onclick="submitThought()">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Client-Side State Controller Script -->
+<script>
+    let currentState = 'pip-speaking';
+    let isMicActive = false;
+
+    const stateBtns = {
+      'idle': document.getElementById('btn-state-idle'),
+      'listening': document.getElementById('btn-state-listening'),
+      'pip-speaking': document.getElementById('btn-state-pip-speaking'),
+      'sequential': document.getElementById('btn-state-sequential'),
+      'interrupted': document.getElementById('btn-state-interrupted'),
+      'welcome': document.getElementById('btn-state-welcome')
+    };
+
+    const elements = {
+      dialoguePip: document.getElementById('dialogue-pip'),
+      dialogueNori: document.getElementById('dialogue-nori'),
+      listeningTranscript: document.getElementById('listening-transcript'),
+      welcomeCard: document.getElementById('welcome-card'),
+      interruptedPill: document.getElementById('interrupted-pill'),
+      statusText: document.getElementById('status-text'),
+      statusPulseRing: document.getElementById('status-pulse-ring'),
+      statusPulseDot: document.getElementById('status-pulse-dot'),
+      micRippleOuter: document.getElementById('mic-ripple-outer'),
+      micRippleInner: document.getElementById('mic-ripple-inner'),
+      micCueLabel: document.getElementById('mic-cue-label'),
+      micIcon: document.getElementById('mic-icon'),
+      haloPip: document.getElementById('halo-pip'),
+      haloNori: document.getElementById('halo-nori'),
+      haloMilo: document.getElementById('halo-milo'),
+      haloTavi: document.getElementById('halo-tavi'),
+      chipPip: document.getElementById('chip-pip'),
+      chipNori: document.getElementById('chip-nori'),
+      chipMilo: document.getElementById('chip-milo'),
+      chipTavi: document.getElementById('chip-tavi')
+    };
+
+    function resetVisuals() {
+      // Hide all dialogue overlays
+      [elements.dialoguePip, elements.dialogueNori, elements.listeningTranscript, elements.welcomeCard, elements.interruptedPill].forEach(el => {
+        el.classList.add('opacity-0', 'pointer-events-none', 'scale-95');
+        el.classList.remove('opacity-100', 'scale-100');
+      });
+
+      // Clear Halos
+      [elements.haloPip, elements.haloNori, elements.haloMilo, elements.haloTavi].forEach(halo => {
+        halo.classList.remove('opacity-100');
+        halo.classList.add('opacity-0');
+      });
+
+      // Reset Mic Ripple
+      elements.micRippleOuter.classList.remove('opacity-100', 'scale-125');
+      elements.micRippleOuter.classList.add('opacity-0', 'scale-95');
+      elements.micRippleInner.classList.remove('opacity-100', 'scale-110');
+      elements.micRippleInner.classList.add('opacity-0', 'scale-90');
+
+      // Reset button styles
+      Object.keys(stateBtns).forEach(key => {
+        const btn = stateBtns[key];
+        btn.className = "state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all duration-200";
+      });
+
+      // Reset active avatar chips
+      [elements.chipPip, elements.chipNori, elements.chipMilo, elements.chipTavi].forEach(chip => {
+        chip.classList.remove('bg-surface-container-high');
+        chip.classList.add('hover:bg-surface-container');
+      });
+    }
+
+    function setSimState(state) {
+      currentState = state;
+      resetVisuals();
+
+      // Highlight active test switcher tab
+      if (stateBtns[state]) {
+        stateBtns[state].className = "state-tab-btn px-space-md py-1 rounded-full font-label-md text-label-md text-on-surface transition-all duration-200 bg-surface-container-high shadow-sm font-semibold";
+      }
+
+      switch (state) {
+        case 'idle':
+          elements.statusText.textContent = "Room Quiet · 4 Companions Present";
+          elements.statusPulseRing.classList.remove('animate-ping', 'bg-error', 'bg-primary');
+          elements.statusPulseRing.classList.add('bg-secondary-container');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary-container";
+          elements.micCueLabel.textContent = "Tap to Speak";
+          elements.micIcon.textContent = "mic";
+          break;
+
+        case 'listening':
+          elements.statusText.textContent = "Listening to your thoughts...";
+          elements.statusPulseRing.classList.add('animate-ping', 'bg-primary');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-primary";
+          
+          elements.listeningTranscript.classList.remove('opacity-0', 'pointer-events-none', 'scale-95');
+          elements.listeningTranscript.classList.add('opacity-100', 'scale-100');
+          
+          elements.micRippleOuter.classList.remove('opacity-0', 'scale-95');
+          elements.micRippleOuter.classList.add('opacity-100', 'scale-125', 'animate-pulse');
+          elements.micRippleInner.classList.remove('opacity-0', 'scale-90');
+          elements.micRippleInner.classList.add('opacity-100', 'scale-110');
+
+          elements.micCueLabel.textContent = "Listening...";
+          elements.micIcon.textContent = "graphic_eq";
+
+          // Gentle ambient focus across all 4 characters
+          [elements.haloPip, elements.haloNori, elements.haloMilo, elements.haloTavi].forEach(halo => {
+            halo.classList.remove('opacity-0');
+            halo.classList.add('opacity-40');
+          });
+          break;
+
+        case 'pip-speaking':
+          elements.statusText.textContent = "Pip is sharing a thought";
+          elements.statusPulseRing.classList.add('animate-ping', 'bg-primary-container');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-primary-container";
+
+          elements.dialoguePip.classList.remove('opacity-0', 'pointer-events-none', 'scale-95');
+          elements.dialoguePip.classList.add('opacity-100', 'scale-100');
+
+          elements.haloPip.classList.remove('opacity-0');
+          elements.haloPip.classList.add('opacity-100');
+
+          elements.chipPip.classList.add('bg-surface-container-high');
+          elements.micCueLabel.textContent = "Pip Speaking (Tap mic to pause)";
+          elements.micIcon.textContent = "volume_up";
+          break;
+
+        case 'sequential':
+          elements.statusText.textContent = "Nori responding to Pip";
+          elements.statusPulseRing.classList.add('animate-ping', 'bg-tertiary');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary";
+
+          elements.dialogueNori.classList.remove('opacity-0', 'pointer-events-none', 'scale-95');
+          elements.dialogueNori.classList.add('opacity-100', 'scale-100');
+
+          elements.haloNori.classList.remove('opacity-0');
+          elements.haloNori.classList.add('opacity-100');
+
+          elements.chipNori.classList.add('bg-surface-container-high');
+          elements.micCueLabel.textContent = "Nori Speaking";
+          elements.micIcon.textContent = "volume_up";
+          break;
+
+        case 'interrupted':
+          elements.statusText.textContent = "Interrupted · Ready to resume";
+          elements.statusPulseRing.classList.remove('animate-ping');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-outline";
+
+          elements.interruptedPill.classList.remove('opacity-0', 'pointer-events-none');
+          elements.interruptedPill.classList.add('opacity-100');
+
+          elements.micCueLabel.textContent = "Tap to resume or ask new question";
+          elements.micIcon.textContent = "mic";
+          break;
+
+        case 'welcome':
+          elements.statusText.textContent = "Room Ready · Say Hello";
+          elements.statusPulseRing.classList.remove('animate-ping');
+          elements.statusPulseDot.className = "relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary-container";
+
+          elements.welcomeCard.classList.remove('opacity-0', 'pointer-events-none', 'scale-95');
+          elements.welcomeCard.classList.add('opacity-100', 'scale-100');
+
+          elements.micCueLabel.textContent = "Tap mic or select a prompt";
+          elements.micIcon.textContent = "mic";
+          break;
+      }
+    }
+
+    function toggleMicrophone() {
+      if (currentState === 'listening') {
+        setSimState('pip-speaking');
+      } else if (currentState === 'pip-speaking' || currentState === 'sequential') {
+        setSimState('interrupted');
+      } else {
+        setSimState('listening');
+      }
+    }
+
+    function focusCharacter(charKey) {
+      if (charKey === 'pip') setSimState('pip-speaking');
+      else if (charKey === 'nori') setSimState('sequential');
+      else {
+        resetVisuals();
+        elements.statusText.textContent = charKey.charAt(0).toUpperCase() + charKey.slice(1) + " is focused";
+        if (elements['halo' + charKey.charAt(0).toUpperCase() + charKey.slice(1)]) {
+          elements['halo' + charKey.charAt(0).toUpperCase() + charKey.slice(1)].classList.add('opacity-80');
+        }
+        elements['chip' + charKey.charAt(0).toUpperCase() + charKey.slice(1)].classList.add('bg-surface-container-high');
+      }
+    }
+
+    function startIdea(prompt) {
+      document.getElementById('thought-input').value = prompt;
+      setSimState('listening');
+      setTimeout(() => {
+        setSimState('pip-speaking');
+      }, 1400);
+    }
+
+    function handleThoughtSubmit(e) {
+      if (e.key === 'Enter') submitThought();
+    }
+
+    function submitThought() {
+      const input = document.getElementById('thought-input');
+      if (input.value.trim() !== '') {
+        document.getElementById('live-speech-transcription').textContent = `"${input.value.trim()}"`;
+        input.value = '';
+        setSimState('listening');
+        setTimeout(() => {
+          setSimState('pip-speaking');
+        }, 1200);
+      }
+    }
+
+    function toggleVolumeSlider() {
+      const popover = document.getElementById('volume-popover');
+      popover.classList.toggle('hidden');
+    }
+
+    // Initialize with Pip speaking as shown in primary inspiration
+    document.addEventListener('DOMContentLoaded', () => {
+      setSimState('pip-speaking');
+    });
+  </script>
+</div></main><footer class="w-full py-space-md bg-transparent pointer-events-none mt-auto"><div class="w-full px-gutter flex items-center justify-between text-on-surface-variant/60 font-label-sm text-label-sm pointer-events-auto"><span>Spatial Presence Engine</span><div class="flex items-center gap-space-sm"><span class="inline-block w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span><span>Harmonized Ivory Canvas</span></div></div></footer></body></html>

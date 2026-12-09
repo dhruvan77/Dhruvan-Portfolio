@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-fixed":"#002114","primary-fixed-dim":"#68dba9","surface-container-low":"#eff4ff","inverse-surface":"#213145","outline-variant":"#bccac0","on-background":"#0b1c30","surface":"#f8f9ff","on-primary-container":"#f5fff7","surface-container-high":"#dce9ff","surface-container":"#e5eeff","surface-bright":"#f8f9ff","on-tertiary-fixed-variant":"#003ea8","tertiary-fixed":"#dbe1ff","on-secondary-container":"#586377","tertiary":"#0051d5","on-primary-fixed-variant":"#005137","on-secondary-fixed":"#111c2d","surface-container-lowest":"#ffffff","primary":"#006948","primary-fixed":"#85f8c4","surface-tint":"#006c4a","secondary-fixed":"#d8e3fb","tertiary-container":"#316bf3","on-surface-variant":"#3d4a42","on-tertiary-fixed":"#00174b","on-secondary":"#ffffff","on-error-container":"#93000a","on-surface":"#0b1c30","surface-dim":"#cbdbf5","surface-container-highest":"#d3e4fe","on-tertiary":"#ffffff","secondary-fixed-dim":"#bcc7de","secondary-container":"#d5e0f8","on-error":"#ffffff","on-secondary-fixed-variant":"#3c475a","on-primary":"#ffffff","surface-variant":"#d3e4fe","background":"#f8f9ff","inverse-on-surface":"#eaf1ff","outline":"#6d7a72","error-container":"#ffdad6","error":"#ba1a1a","inverse-primary":"#68dba9","on-tertiary-container":"#fefcff","primary-container":"#00855d","secondary":"#545f73","tertiary-fixed-dim":"#b4c5ff"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"margin-mobile":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"2rem","space-md":"1rem","gutter-mobile":"0.75rem","gutter":"1.5rem"},fontFamily:{"metric-num-lg":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Inter"],"display-lg":["Plus Jakarta Sans"],"label-md":["Inter"],"body-lg":["Inter"],"body-sm":["Inter"],"metric-num-md":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"code-tabular":["Inter"],"label-sm":["Inter"]},fontSize:{"metric-num-lg":["2rem",{"lineHeight":"2.25rem","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-xl-mobile":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"600"}],"display-lg-mobile":["2.25rem",{"lineHeight":"2.75rem","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-lg":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-xl":["2.25rem",{"lineHeight":"2.75rem","letterSpacing":"-0.025em","fontWeight":"600"}],"headline-sm":["1.125rem",{"lineHeight":"1.5rem","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["0.9375rem",{"lineHeight":"1.5rem","letterSpacing":"0em","fontWeight":"400"}],"display-lg":["3.5rem",{"lineHeight":"4rem","letterSpacing":"-0.03em","fontWeight":"700"}],"label-md":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"500"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","letterSpacing":"-0.01em","fontWeight":"400"}],"body-sm":["0.8125rem",{"lineHeight":"1.25rem","letterSpacing":"0.005em","fontWeight":"400"}],"metric-num-md":["1.5rem",{"lineHeight":"1.75rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["1.375rem",{"lineHeight":"1.75rem","letterSpacing":"-0.015em","fontWeight":"600"}],"code-tabular":["0.8125rem",{"lineHeight":"1.25rem","letterSpacing":"0em","fontWeight":"500"}],"label-sm":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.04em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><aside class="fixed left-0 top-0 h-full w-72 bg-inverse-surface text-inverse-on-surface z-50 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="h-16 px-space-md flex items-center gap-space-sm bg-inverse-surface"><img alt="FinWise AI Brand Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCNmGM7q-lIrxUWjsWBfJESCRdJmdDG_xdAkdQo1Fx-EX9jpkUUe_bDpLKugwqZ0Oog-nwYzzWdnxNRYlGp7PDLiXVtbe9dtIC22xMtJng4Dxb9gMSzfrAKRcNU26_0nXLNM-p3xn3CiOu7EjEFrZmg0ypklarqx3KxHWJ_JLeKYbWKDjhD5ZuDxM_94lrGa8BUhxxLi8oOHNELBorGXsHj-iXYRo5Vw-kT_a9DneuR"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-white leading-tight">FinWise AI</span><span class="font-label-sm text-label-sm text-outline-variant tracking-wider uppercase leading-none">Financial Intelligence</span></div></div><div class="px-space-md py-space-sm"><div class="flex items-center justify-between px-space-sm py-space-xs rounded-lg bg-surface-container-lowest/10"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary-fixed animate-pulse"></span><span class="font-label-sm text-label-sm text-white">Groq 120B Active</span></div><span class="font-code-tabular text-code-tabular text-outline-variant">42ms</span></div></div><nav class="flex flex-col gap-space-sm px-space-md py-space-xs" data-active-classes="bg-primary text-on-primary font-label-md rounded-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-1"><span class="px-space-sm pt-space-xs font-label-sm text-label-sm text-outline-variant font-bold uppercase tracking-wider">Core Intelligence</span><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[18px]">space_dashboard</span><span>Overview</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-2 transition-colors bg-primary text-on-primary font-label-md rounded-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="financial-digital-twin" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span><span>Financial Digital Twin</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="ai-simulator" href="#"><span class="material-symbols-outlined text-[18px]">psychology</span><span>AI Simulator</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="stress-testing" href="#"><span class="material-symbols-outlined text-[18px]">speed</span><span>Stress Testing</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="predictions" href="#"><span class="material-symbols-outlined text-[18px]">trending_up</span><span>Predictions</span></a></div><div class="flex flex-col gap-1"><span class="px-space-sm pt-space-xs font-label-sm text-label-sm text-outline-variant font-bold uppercase tracking-wider">Financial Management</span><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="transactions" href="#"><span class="material-symbols-outlined text-[18px]">receipt_long</span><span>Transactions</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="analytics" href="#"><span class="material-symbols-outlined text-[18px]">insights</span><span>Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="budgets" href="#"><span class="material-symbols-outlined text-[18px]">account_balance_wallet</span><span>Budgets</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="financial-goals" href="#"><span class="material-symbols-outlined text-[18px]">flag</span><span>Financial Goals</span></a></div><div class="flex flex-col gap-1"><span class="px-space-sm pt-space-xs font-label-sm text-label-sm text-outline-variant font-bold uppercase tracking-wider">AI Advisory</span><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="ai-financial-coach" href="#"><span class="material-symbols-outlined text-[18px]">support_agent</span><span>AI Financial Coach</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="alerts-and-anomalies" href="#"><span class="material-symbols-outlined text-[18px]">warning</span><span>Alerts &amp; Anomalies</span></a></div><div class="flex flex-col gap-1"><span class="px-space-sm pt-space-xs font-label-sm text-label-sm text-outline-variant font-bold uppercase tracking-wider">System</span><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg font-label-md text-label-md text-outline-variant hover:bg-surface-container-lowest/10 hover:text-white transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a></div></nav></div><div class="p-space-md"><div class="p-space-sm rounded-lg bg-surface-container-lowest/10 flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col"><span class="font-label-md text-label-md text-white font-medium">Arjun Mehta</span><span class="font-label-sm text-label-sm text-primary-fixed-dim">Pro Tier • Sovereign</span></div></div><span class="material-symbols-outlined text-outline-variant text-[18px]">unfold_more</span></div></div></aside><div class="pl-72 flex flex-col min-h-screen"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-lg"><div class="relative flex items-center w-72"><span class="material-symbols-outlined absolute left-3 text-secondary text-[20px]">search</span><input class="w-full pl-9 pr-space-sm py-1.5 rounded-lg bg-surface-container-lowest font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none" placeholder="Search telemetry, assets, models..." type="text"/></div><div class="hidden xl:flex items-center gap-space-md py-1 px-space-md rounded-lg bg-surface-container"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-secondary uppercase">Net Worth</span><span class="font-metric-num-md text-metric-num-md text-primary">₹14,82,450</span></div><span class="text-outline-variant">|</span><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-secondary uppercase">Safe Spend</span><span class="font-metric-num-md text-metric-num-md text-on-surface">₹42,500</span></div></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Groq 120B Connected</span></div><button class="relative p-2 rounded-lg text-secondary hover:text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-error text-on-error font-label-sm text-[10px] flex items-center justify-center font-bold">3</span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-none">Arjun Mehta</span><span class="font-label-sm text-label-sm text-secondary leading-tight">Pro Member</span></div><span class="material-symbols-outlined text-secondary text-[18px]">expand_more</span></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full">
+<div class="p-space-lg max-w-[1600px] mx-auto w-full flex flex-col gap-space-lg">
+<!-- Top Meta Status & Twin Integrity Banner -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-lg shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-1 min-w-0 z-10">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="px-space-sm py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+            Neural Mesh Active
+          </span>
+<span class="text-secondary font-code-tabular text-code-tabular">SYNAPSE_ID: DT-8842-AX</span>
+<span class="text-outline-variant font-label-sm">|</span>
+<span class="text-secondary font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">memory</span>
+            Groq Llama 3 120B Cognitive Sync • 42ms
+          </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mt-1">Financial Digital Twin</h1>
+<p class="font-body-md text-body-md text-secondary max-w-2xl">
+          Deterministic mathematical replica simulating continuous liquidity flux, capital reserves, and structural systemic resilience.
+        </p>
+</div>
+<!-- Key Twin Telemetry Metrics -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-md z-10">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Sync Integrity</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-metric-num-lg text-metric-num-lg text-primary">98.4%</span>
+</div>
+<span class="font-code-tabular text-code-tabular text-primary font-medium mt-0.5">High Conviction</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Active Nodes</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-metric-num-lg text-metric-num-lg text-on-surface">10</span>
+<span class="font-label-sm text-label-sm text-secondary">Synapses</span>
+</div>
+<span class="font-code-tabular text-code-tabular text-secondary mt-0.5">4 Bank • 3 Demat • 3 Debt</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Liquid Solvency</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-metric-num-lg text-metric-num-lg text-on-surface">₹4.20L</span>
+</div>
+<span class="font-code-tabular text-code-tabular text-primary mt-0.5">+₹12.4k this week</span>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Runway Health</span>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-metric-num-lg text-metric-num-lg text-tertiary">7.8</span>
+<span class="font-label-sm text-label-sm text-secondary">mo</span>
+</div>
+<span class="font-code-tabular text-code-tabular text-secondary mt-0.5">Zero-inflow survival</span>
+</div>
+</div>
+</div>
+<!-- Main Workspace Layout: Central Visual Topology + Behavioral Analysis -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg">
+<!-- Interactive Financial Genome Topology Canvas (Col 8) -->
+<div class="xl:col-span-8 flex flex-col gap-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md relative overflow-hidden">
+<!-- Topology Header & Controls -->
+<div class="flex items-center justify-between flex-wrap gap-space-sm z-10">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">hub</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Financial Genome Topology</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Algorithmic directed graph • Live cashflow momentum &amp; capital sinks</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1 rounded-lg">
+<button class="px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm font-semibold transition-all" id="viewMeshBtn">Capital Mesh</button>
+<button class="px-space-sm py-1 rounded text-secondary hover:text-on-surface font-label-sm text-label-sm transition-all" id="viewStressBtn">Risk Vectors</button>
+<button class="px-space-sm py-1 rounded text-secondary hover:text-on-surface font-label-sm text-label-sm transition-all" id="viewEntropyBtn">Entropy Map</button>
+</div>
+</div>
+<!-- Interactive SVG/HTML Canvas Area -->
+<div class="relative w-full h-[520px] rounded-xl bg-surface-container-low overflow-hidden flex items-center justify-center p-space-md">
+<!-- Background Decorative Grid Lines -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-25" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="32" id="twinGrid" patternunits="userSpaceOnUse" width="32">
+<path class="text-secondary" d="M 32 0 L 0 0 0 32" fill="none" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.75"></path>
+</pattern>
+<lineargradient id="streamGradInflow" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#006948" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#006948" stop-opacity="0.8"></stop>
+</lineargradient>
+<lineargradient id="streamGradOutflow" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#0051d5" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#ba1a1a" stop-opacity="0.4"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#twinGrid)" height="100%" width="100%"></rect>
+<!-- Directed Flow Vector Paths -->
+<!-- Salary to Core -->
+<path class="animate-pulse" d="M 140 90 C 260 90, 310 260, 440 260" fill="none" stroke="#006948" stroke-dasharray="6 4" stroke-width="2.5"></path>
+<!-- Consulting to Core -->
+<path d="M 140 230 C 250 230, 310 260, 440 260" fill="none" stroke="#006948" stroke-dasharray="4 4" stroke-width="1.5"></path>
+<!-- Dividends to Core -->
+<path d="M 140 370 C 250 370, 320 260, 440 260" fill="none" stroke="#006948" stroke-dasharray="3 3" stroke-width="1.2"></path>
+<!-- Core to Fixed Sinks -->
+<path d="M 520 260 C 620 260, 640 110, 750 110" fill="none" stroke="#545f73" stroke-dasharray="5 3" stroke-width="2"></path>
+<!-- Core to Asset Pools -->
+<path d="M 520 260 C 620 260, 650 260, 750 260" fill="none" stroke="#006948" stroke-width="2.5"></path>
+<!-- Core to Discretionary Sinks -->
+<path d="M 520 260 C 620 260, 640 410, 750 410" fill="none" stroke="#ba1a1a" stroke-dasharray="4 4" stroke-width="1.5"></path>
+</svg>
+<!-- Topology Interactive Nodes (HTML Anchors) -->
+<!-- INFLOW NODES (Left Column) -->
+<div class="absolute left-6 top-12 flex flex-col gap-4 z-20">
+<div class="text-left">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Inflow Tributaries</span>
+</div>
+<!-- Node 1: Primary Salary -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center gap-3 w-48 border-l-4 border-l-primary">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Primary Salary</span>
+<span class="font-metric-num-md text-[14px] text-primary">₹2,40,000<span class="text-secondary text-[11px] font-normal">/mo</span></span>
+</div>
+</div>
+<!-- Node 2: Consulting Stream -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center gap-3 w-48 border-l-4 border-l-primary">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Advisory Retainer</span>
+<span class="font-metric-num-md text-[14px] text-primary">₹45,000<span class="text-secondary text-[11px] font-normal">/mo</span></span>
+</div>
+</div>
+<!-- Node 3: Equity Yield -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center gap-3 w-48 border-l-4 border-l-primary">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">query_stats</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Demat Dividends</span>
+<span class="font-metric-num-md text-[14px] text-primary">₹6,200<span class="text-secondary text-[11px] font-normal">/mo</span></span>
+</div>
+</div>
+</div>
+<!-- CENTRAL CORE NODE: Dynamic Liquidity Nexus -->
+<div class="relative z-30 flex flex-col items-center">
+<div class="relative group cursor-pointer">
+<!-- Pulse rings around central core -->
+<div class="absolute -inset-4 rounded-full bg-primary/20 blur-md animate-pulse"></div>
+<div class="relative w-36 h-36 rounded-full bg-surface-container-lowest p-2 shadow-xl flex flex-col items-center justify-center text-center">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary mb-1">
+<span class="material-symbols-outlined text-[20px]">account_balance</span>
+</div>
+<span class="font-label-sm text-[11px] text-secondary uppercase font-bold tracking-tight">Core Liquidity</span>
+<span class="font-metric-num-md text-metric-num-md text-on-surface font-bold">₹4.20L</span>
+<span class="font-code-tabular text-[10px] text-primary font-semibold">Ready Buffer</span>
+</div>
+</div>
+<div class="mt-2 px-space-sm py-0.5 rounded-full bg-surface-container-lowest text-secondary font-code-tabular text-[11px] shadow-sm">
+                Velocity: ₹9.7k/day
+              </div>
+</div>
+<!-- OUTFLOW & ASSET SINKS (Right Column) -->
+<div class="absolute right-6 top-8 flex flex-col gap-3.5 z-20">
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Cap Reserves &amp; Sinks</span>
+</div>
+<!-- Sink 1: Fixed Obligations -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center justify-between w-52 border-r-4 border-r-secondary">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Fixed Debt &amp; Rent</span>
+<span class="font-label-sm text-[11px] text-secondary">EMI + Shelter</span>
+</div>
+</div>
+<span class="font-metric-num-md text-[13px] text-on-surface">₹70,000</span>
+</div>
+<!-- Sink 2: Wealth Compounding Nodes -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center justify-between w-52 border-r-4 border-r-primary">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Assets &amp; SGB</span>
+<span class="font-label-sm text-[11px] text-primary">Equity + Gold</span>
+</div>
+</div>
+<div class="flex flex-col text-right">
+<span class="font-metric-num-md text-[13px] text-primary font-bold">₹13.70L</span>
+<span class="font-code-tabular text-[10px] text-secondary">SIP: ₹50k/mo</span>
+</div>
+</div>
+<!-- Sink 3: Emergency Reserve -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center justify-between w-52 border-r-4 border-r-tertiary">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">shield</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Safety Reserve</span>
+<span class="font-label-sm text-[11px] text-secondary">Liquid Arbitrage</span>
+</div>
+</div>
+<span class="font-metric-num-md text-[13px] text-tertiary">₹3.50L</span>
+</div>
+<!-- Sink 4: Variable Lifestyle & Burn -->
+<div class="group cursor-pointer bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md transition-all flex items-center justify-between w-52 border-r-4 border-r-error">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-error-container/40 flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+</div>
+<div class="flex flex-col text-left">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Lifestyle Burn</span>
+<span class="font-label-sm text-[11px] text-secondary">Elastic Margin</span>
+</div>
+</div>
+<span class="font-metric-num-md text-[13px] text-error font-semibold">~₹42.5k</span>
+</div>
+</div>
+<!-- Canvas Bottom Context Bar -->
+<div class="absolute bottom-4 left-6 right-6 flex items-center justify-between bg-surface-container-lowest/90 backdrop-blur-md px-space-md py-2 rounded-lg">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Capital Accumulation</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Invariable Outflow</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="font-label-sm text-label-sm text-secondary">Friction Sink</span>
+</div>
+</div>
+<span class="font-code-tabular text-code-tabular text-secondary">State: Dynamic Equilibrium</span>
+</div>
+</div>
+<!-- Quick Node Insight Footnote -->
+<div class="flex items-center justify-between pt-1">
+<p class="font-body-sm text-body-sm text-secondary">
+<strong class="text-on-surface">Neural Finding:</strong> The liquid buffer exhibits zero contagion risk. 68% of fresh inflows automatically stream into appreciation nodes prior to variable sinks.
+            </p>
+<button class="font-label-sm text-label-sm text-primary hover:text-on-primary-fixed-variant font-semibold flex items-center gap-1 transition-colors">
+              Inspect Node Graph Vectors
+              <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Autonomous Twin Forward-Projection Timeline -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Deterministic Forward-Projection</h3>
+<p class="font-body-sm text-body-sm text-secondary">Simulated trajectory under current savings velocity and market baseline</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-secondary">Target Horizon:</span>
+<span class="px-space-sm py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">T + 12 Months</span>
+</div>
+</div>
+<!-- Timeline Scrubber Container -->
+<div class="relative pt-6 pb-2">
+<!-- Timeline track line -->
+<div class="h-1.5 w-full bg-surface-container-high rounded-full relative overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary via-tertiary to-primary w-full"></div>
+</div>
+<!-- Milestone Points Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md mt-6 relative">
+<!-- Point 0: Present -->
+<div class="flex flex-col relative group">
+<div class="absolute -top-[33px] left-0 w-4 h-4 rounded-full bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-on-primary"></div>
+</div>
+<span class="font-code-tabular text-[12px] text-secondary uppercase font-semibold">T + 0 • Present</span>
+<span class="font-headline-sm text-[16px] text-on-surface mt-1 font-semibold">Baseline Organism</span>
+<p class="font-body-sm text-[12px] text-secondary mt-1">
+                  Net Worth: ₹14.82L. Liquid ratio established at 28.3%.
+                </p>
+<div class="mt-2 text-primary font-code-tabular text-[11px]">System Locked</div>
+</div>
+<!-- Point 1: Month 3 -->
+<div class="flex flex-col relative group">
+<div class="absolute -top-[33px] left-0 w-4 h-4 rounded-full bg-tertiary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-on-primary"></div>
+</div>
+<span class="font-code-tabular text-[12px] text-tertiary uppercase font-semibold">T + 3 Months</span>
+<span class="font-headline-sm text-[16px] text-on-surface mt-1 font-semibold">Emergency Cap 100%</span>
+<p class="font-body-sm text-[12px] text-secondary mt-1">
+                  Liquid contingency vault hits ₹4.50L. Full 6-month safety perimeter secured.
+                </p>
+<div class="mt-2 text-tertiary font-code-tabular text-[11px]">Milestone #1 Achieved</div>
+</div>
+<!-- Point 2: Month 6 -->
+<div class="flex flex-col relative group">
+<div class="absolute -top-[33px] left-0 w-4 h-4 rounded-full bg-on-surface shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-surface"></div>
+</div>
+<span class="font-code-tabular text-[12px] text-secondary uppercase font-semibold">T + 6 Months</span>
+<span class="font-headline-sm text-[16px] text-on-surface mt-1 font-semibold">Debt Pre-closure Gate</span>
+<p class="font-body-sm text-[12px] text-secondary mt-1">
+                  Car loan principal drops below ₹2.1L. Penalty-free liquidation trigger unlocked.
+                </p>
+<div class="mt-2 text-on-surface font-code-tabular text-[11px]">Optional Deleveraging</div>
+</div>
+<!-- Point 3: Month 12 -->
+<div class="flex flex-col relative group">
+<div class="absolute -top-[33px] left-0 w-4 h-4 rounded-full bg-primary shadow-sm flex items-center justify-center">
+<div class="w-1.5 h-1.5 rounded-full bg-on-primary"></div>
+</div>
+<span class="font-code-tabular text-[12px] text-primary uppercase font-semibold">T + 12 Months</span>
+<span class="font-headline-sm text-[16px] text-on-surface mt-1 font-semibold">Net Worth: ₹21.40L</span>
+<p class="font-body-sm text-[12px] text-secondary mt-1">
+                  +44.3% capital expansion. Compounded portfolio yield outpaces living expenditures.
+                </p>
+<div class="mt-2 text-primary font-code-tabular text-[11px]">Sovereign Threshold</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Behavioral Decomposition & Pattern Engine (Col 4) -->
+<div class="xl:col-span-4 flex flex-col gap-space-lg">
+<!-- Twin Behavioral DNA Breakdown -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Twin Behavioral Patterns</h3>
+<span class="px-2 py-0.5 rounded bg-surface-container text-secondary font-code-tabular text-[11px]">AI Profile v4.2</span>
+</div>
+<!-- Inflow Velocity Metric -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">speed</span>
+                Cash-inflow Velocity
+              </span>
+<span class="font-code-tabular text-code-tabular text-primary font-bold">Fast Sweep</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+              Peak liquidity hits on 1st of month. <strong class="text-on-surface">72% of capital</strong> is committed or invested into auto-sinks by the 10th.
+            </p>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden mt-1">
+<div class="bg-primary h-full rounded-full" style="width: 72%;"></div>
+</div>
+<div class="flex justify-between font-code-tabular text-[11px] text-secondary">
+<span>Day 1: ₹2.85L Inflow</span>
+<span>Day 10: 72% Locked</span>
+</div>
+</div>
+<!-- Spending Friction Factor -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-error">nightlife</span>
+                Spending Friction Factor
+              </span>
+<span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-[11px] font-bold">High Sensitivity</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+<strong class="text-error font-medium">14% impulsive expenditure</strong> clusters on Fridays and Saturdays between 8 PM and 1 AM (Dining &amp; E-commerce).
+            </p>
+<div class="p-2.5 rounded bg-surface-container-lowest flex items-center justify-between mt-1">
+<span class="font-label-sm text-label-sm text-secondary">Identified Leakage:</span>
+<span class="font-metric-num-md text-[14px] text-error">~₹8,400 / month</span>
+</div>
+</div>
+<!-- Commitment Elasticity Breakdown -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">pie_chart</span>
+                Commitment Elasticity
+              </span>
+<span class="font-code-tabular text-code-tabular text-on-surface font-semibold">62 / 38 Ratio</span>
+</div>
+<div class="flex items-center h-3 rounded-full overflow-hidden w-full gap-0.5 mt-1">
+<div class="bg-secondary h-full" style="width: 62%;" title="Non-negotiable"></div>
+<div class="bg-primary-fixed-dim h-full" style="width: 38%;" title="Flexible Buffer"></div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<div class="bg-surface-container-lowest p-2 rounded">
+<span class="font-label-sm text-[11px] text-secondary block">Rigid Obligations</span>
+<span class="font-metric-num-md text-[14px] text-on-surface">62% (₹1.20L)</span>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded">
+<span class="font-label-sm text-[11px] text-secondary block">Elastic Buffer</span>
+<span class="font-metric-num-md text-[14px] text-primary">38% (₹73.5k)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Simulation Sandbox Launcher Card -->
+<div class="bg-inverse-surface text-inverse-on-surface rounded-xl p-space-lg shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-12 -bottom-12 w-48 h-48 rounded-full bg-primary/20 blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm z-10">
+<div class="flex items-center gap-space-xs text-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">science</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">What-If Engine</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-white font-bold leading-tight">
+              Test a Decision on this Digital Twin
+            </h3>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80">
+              Simulate high-impact shocks or strategic changes before moving real capital:
+            </p>
+<ul class="flex flex-col gap-2 my-2 font-body-sm text-body-sm text-inverse-on-surface/90">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[16px]">check_circle</span>
+<span>Prepaying ₹3 Lakhs on Home Loan early</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[16px]">check_circle</span>
+<span>Switching to freelance consulting (Income fluctuation)</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-[16px]">check_circle</span>
+<span>Increasing SIP commitments to ₹80k/month</span>
+</li>
+</ul>
+</div>
+<div class="mt-space-md pt-space-sm z-10 flex flex-col gap-2">
+<button class="w-full py-3 px-space-md rounded-lg bg-primary hover:bg-on-primary-fixed-variant text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-space-xs shadow-md transition-all active:scale-[0.99]" id="openSimulatorBtn">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+<span>Launch Twin Simulator Sandbox</span>
+</button>
+<span class="font-code-tabular text-[11px] text-center text-outline-variant">Runs 5,000 Monte Carlo paths in ~180ms</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Connected Neural Sinks Ledger Table -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between flex-wrap gap-space-sm">
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Synchronized Organism Endpoints</h3>
+<span class="font-body-sm text-body-sm text-secondary">Telemetry verification through Open Banking &amp; Account Aggregator API (Setu AA)</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-code-tabular text-code-tabular text-primary bg-primary/10 px-2 py-1 rounded">100% End-to-End Encrypted</span>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-sm text-body-sm border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-4 font-semibold">Node Name &amp; Identifier</th>
+<th class="py-3 px-4 font-semibold">Category</th>
+<th class="py-3 px-4 font-semibold">Telemetry Feed</th>
+<th class="py-3 px-4 font-semibold text-right">Balance / Commitment</th>
+<th class="py-3 px-4 font-semibold text-center">Organism Health</th>
+<th class="py-3 px-4 font-semibold text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary font-bold text-[12px]">HDFC</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Salary &amp; Primary Ops</span>
+<span class="font-code-tabular text-[11px] text-secondary">A/C •••• 9012</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-[11px]">Liquid Hub</span>
+</td>
+<td class="py-3.5 px-4 font-code-tabular text-code-tabular text-secondary">Active • 12 mins ago</td>
+<td class="py-3.5 px-4 text-right font-metric-num-md text-[14px] text-on-surface font-semibold">₹3,42,120</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-[11px] font-semibold">Optimal</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<button class="text-secondary hover:text-on-surface font-label-sm text-label-sm font-medium">Re-weight</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-tertiary font-bold text-[12px]">ZRD</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Zerodha Growth Demat</span>
+<span class="font-code-tabular text-[11px] text-secondary">Client ID •••• AX4</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary font-label-sm text-[11px]">Appreciating Asset</span>
+</td>
+<td class="py-3.5 px-4 font-code-tabular text-code-tabular text-secondary">Sync: CDSL Live</td>
+<td class="py-3.5 px-4 text-right font-metric-num-md text-[14px] text-primary font-bold">₹8,42,850</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-[11px] font-semibold">Alpha +4.2%</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<button class="text-secondary hover:text-on-surface font-label-sm text-label-sm font-medium">Stress-test</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface font-bold text-[12px]">ICICI</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Home Mortgage Facility</span>
+<span class="font-code-tabular text-[11px] text-secondary">Loan ID •••• 5591</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">Structural Obligation</span>
+</td>
+<td class="py-3.5 px-4 font-code-tabular text-code-tabular text-secondary">Monthly Debit (5th)</td>
+<td class="py-3.5 px-4 text-right font-metric-num-md text-[14px] text-secondary font-semibold">₹38,200/mo</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-secondary font-label-sm text-[11px] font-semibold">8.45% ROI</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<button class="text-secondary hover:text-on-surface font-label-sm text-label-sm font-medium">Prepay Model</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low/60 transition-colors">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-error font-bold text-[12px]">AXIS</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Magnus Credit Reserve</span>
+<span class="font-code-tabular text-[11px] text-secondary">Card •••• 8820</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-4">
+<span class="px-2 py-0.5 rounded bg-error-container/40 text-on-error-container font-label-sm text-[11px]">High Friction Potential</span>
+</td>
+<td class="py-3.5 px-4 font-code-tabular text-code-tabular text-secondary">Real-time Webhook</td>
+<td class="py-3.5 px-4 text-right font-metric-num-md text-[14px] text-error font-semibold">₹18,450 Due</td>
+<td class="py-3.5 px-4 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-[11px] font-semibold">Auto-Pay Active</span>
+</td>
+<td class="py-3.5 px-4 text-right">
+<button class="text-secondary hover:text-on-surface font-label-sm text-label-sm font-medium">Limit Cap</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Inline Micro-interaction Script for Sandbox Modal / Switching Views -->
+<script>
+    (function initTwinInteractivity() {
+      const simBtn = document.getElementById('openSimulatorBtn');
+      if (simBtn) {
+        simBtn.addEventListener('click', () => {
+          const originalText = simBtn.innerHTML;
+          simBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[20px] animate-spin">refresh</span>
+            <span>Synthesizing Monte Carlo Paths...</span>
+          `;
+          setTimeout(() => {
+            simBtn.innerHTML = `
+              <span class="material-symbols-outlined text-[20px]">check</span>
+              <span>Twin Model Cloned to Simulator</span>
+            `;
+            setTimeout(() => {
+              simBtn.innerHTML = originalText;
+            }, 2500);
+          }, 800);
+        });
+      }
+
+      // Quick tab toggle indicators
+      const tabs = [
+        document.getElementById('viewMeshBtn'),
+        document.getElementById('viewStressBtn'),
+        document.getElementById('viewEntropyBtn')
+      ].filter(Boolean);
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => {
+            t.className = "px-space-sm py-1 rounded text-secondary hover:text-on-surface font-label-sm text-label-sm transition-all";
+          });
+          tab.className = "px-space-sm py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm font-semibold transition-all";
+        });
+      });
+    })();
+  </script>
+</div></main></div></body></html>

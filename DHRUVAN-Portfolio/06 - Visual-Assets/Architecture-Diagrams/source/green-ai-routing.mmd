@@ -1,0 +1,11 @@
+flowchart TD
+    A([Prompt]) --> B[Heuristic classifier<br/>word count, keywords, code signals,<br/>structure]
+    B --> T{Complexity tier}
+    T -- LOW --> S1[Smaller model<br/>GPT-OSS 20B via Groq]
+    T -- MEDIUM --> S2[Smaller model<br/>GPT-OSS 20B via Groq]
+    T -- HIGH --> S3[Larger model<br/>GPT-OSS 120B via Groq]
+    S1 & S2 & S3 --> X{Provider call ok?}
+    X -- No --> FB[Fallback chain<br/>try the next tier]
+    FB --> X
+    X -- Yes --> M[Estimate energy and CO2<br/>Power x Time, grid intensity<br/>heuristic assumptions]
+    M --> R([Response + sustainability metrics])
